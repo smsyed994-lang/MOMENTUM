@@ -6,7 +6,6 @@ ABBV,AbbVie,Health Care
 ACN,Accenture,Information Technology
 ADBE,Adobe Inc.,Information Technology
 AMD,Advanced Micro Devices,Information Technology
-AES,AES Corporation,Utilities
 AFL,Aflac,Financials
 A,Agilent Technologies,Health Care
 APD,Air Products,Materials
@@ -61,7 +60,6 @@ BAX,Baxter International,Health Care
 BDX,Becton Dickinson,Health Care
 BRK-B,Berkshire Hathaway,Financials
 BBY,Best Buy,Consumer Discretionary
-TECH,Bio-Techne,Health Care
 BIIB,Biogen,Health Care
 BLK,BlackRock,Financials
 BX,Blackstone Inc.,Financials
@@ -393,6 +391,7 @@ RSG,Republic Services,Industrials
 RMD,ResMed,Health Care
 RVTY,Revvity,Health Care
 HOOD,Robinhood Markets,Financials
+RKT,Rocket Companies,Financials
 ROK,Rockwell Automation,Industrials
 ROL,"Rollins, Inc.",Industrials
 ROP,Roper Technologies,Information Technology
@@ -407,6 +406,7 @@ SLB,Schlumberger,Energy
 STX,Seagate Technology,Information Technology
 SRE,Sempra,Utilities
 NOW,ServiceNow,Information Technology
+SN,SharkNinja,Consumer Discretionary
 SHW,Sherwin-Williams,Materials
 SPG,Simon Property Group,Real Estate
 SKYD,Skydance,Communication Services
